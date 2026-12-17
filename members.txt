@@ -1,0 +1,10 @@
+M101|Arun|CSE
+M102|Priya|IT
+M103|Karthik|ECE
+M104|Divya|CSE
+M105|Rahul|MECH
+M106|Sneha|IT
+M107|Vignesh|EEE
+M108|Nithya|CSE
+M109|Sanjay|AIML
+M110|Harini|ECE
