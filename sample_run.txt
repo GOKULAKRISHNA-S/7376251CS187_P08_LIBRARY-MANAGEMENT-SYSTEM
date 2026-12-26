@@ -1,0 +1,153 @@
+LIBRARY MANAGEMENT SYSTEM - SAMPLE RUN
+
+                    MAIN MENU
+
+--- BOOK MANAGEMENT ---
+1. Add Book
+2. View Books
+3. Search Book
+4. Update Book
+5. Delete Book
+6. Increase Copies
+
+--- MEMBER MANAGEMENT ---
+7. Register Member
+8. View Members
+9. Search Member
+10. Update Member
+11. Delete Member
+
+--- ISSUE AND RETURN ---
+12. Issue Book
+13. View Issued Books
+14. Return Book
+
+--- REPORTS ---
+15. Overdue Books Report
+
+16. Exit
+
+--------------------------------------------------
+
+TEST CASE 1: VIEW BOOKS
+
+Enter your choice: 2
+
+Book ID: BK101
+Title: Wings of Fire
+Author: A P J Abdul Kalam
+Total Copies: 3
+Available: 3
+Borrowed: 0
+-----------------------
+
+Book ID: BK102
+Title: Python Basics
+Author: John Smith
+Total Copies: 5
+Available: 5
+Borrowed: 0
+-----------------------
+
+[Other sample books displayed...]
+
+--------------------------------------------------
+
+TEST CASE 2: SEARCH FOR A BOOK
+
+Enter your choice: 3
+Enter title or author: python
+
+{'id': 'BK102', 'title': 'Python Basics', 'author': 'John Smith', 'total': 5, 'available': 5}
+
+--------------------------------------------------
+
+TEST CASE 3: REGISTER A MEMBER
+
+Enter your choice: 7
+Enter Member ID: M111
+Enter Member Name: Gokul
+Enter Department: CSE
+
+Members saved successfully!
+Member registered successfully!
+
+--------------------------------------------------
+
+TEST CASE 4: ISSUE A BOOK
+
+Enter your choice: 12
+Enter Book ID: BK101
+Enter Member ID: M111
+Enter Issue Date (DD-MM-YYYY): 01-01-2025
+
+Books saved successfully!
+Issue records saved successfully!
+
+Book issued successfully!
+Book ID: BK101
+Member ID: M111
+Issue Date: 01-01-2025
+
+--------------------------------------------------
+
+TEST CASE 5: VIEW ISSUED BOOKS
+
+Enter your choice: 13
+
+========== ISSUED BOOKS ==========
+
+Book ID: BK101
+Book Title: Wings of Fire
+Member ID: M111
+Member Name: Gokul
+Issue Date: 01-01-2025
+Status: Currently Borrowed
+
+--------------------------------------------------
+
+TEST CASE 6: OVERDUE BOOKS REPORT
+
+Enter your choice: 15
+Enter today's date (DD-MM-YYYY): 20-01-2025
+
+========== OVERDUE BOOKS REPORT ==========
+
+Book ID: BK101
+Book Title: Wings of Fire
+Member ID: M111
+Member Name: Gokul
+Issue Date: 01-01-2025
+Borrowed Days: 19
+Overdue Days: 5
+Fine: Rs. 10
+
+--------------------------------------------------
+
+TEST CASE 7: RETURN A BOOK
+
+Enter your choice: 14
+Enter Book ID: BK101
+Enter Member ID: M111
+Enter Return Date (DD-MM-YYYY): 20-01-2025
+
+Books saved successfully!
+Issue records saved successfully!
+
+Book returned successfully!
+Book ID: BK101
+Member ID: M111
+Issued Date: 01-01-2025
+Return Date: 20-01-2025
+Fine: Rs. 10
+Available Copies: 3
+
+--------------------------------------------------
+
+TEST CASE 8: EXIT APPLICATION
+
+Enter your choice: 16
+
+Thank you for using Library Management System!
+
+                    END OF RUN
