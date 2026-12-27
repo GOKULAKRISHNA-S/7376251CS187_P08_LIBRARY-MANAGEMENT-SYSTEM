@@ -85,7 +85,7 @@ def search_book():
         if not books:
             print("Book not found!")
             return
-        for book in books:
+        for book in books :
             print("\nBook Found!")
             print("Book ID:", book["book_id"])
             print("Title:", book["title"])
@@ -549,6 +549,7 @@ def return_book():
         return
     cursor = conn.cursor(dictionary=True)
     try:
+        conn.start_transaction()
         # Find the active issue
         cursor.execute(
             """
@@ -935,4 +936,6 @@ def main():
         else:
             print("Invalid choice! Please enter 1-18.")
 
-main()
+
+if __name__ == "__main__":
+    main()
